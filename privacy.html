@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- 独立说明站：仅提供监控工具的公开说明，页面文件不包含后台采集程序或凭据。 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GGJIA Keyword Monitor 的应用说明、隐私政策与使用条款。">
+  <title>隐私政策 · GGJIA Keyword Monitor</title>
+  <meta name="application-name" content="GGJIA Keyword Monitor">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://monitor.ggjia-led.com/privacy.html">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header><div class="header-inner"><a class="brand" href="./index.html">GGJIA Keyword Monitor</a><nav aria-label="公开说明页面"><a href="./index.html">应用说明</a><a href="./privacy.html" aria-current="page">隐私政策</a><a href="./terms.html">使用条款</a></nav></div></header>
+  <main><div class="document-label">公开隐私政策 · 无需登录阅读</div>
+<h1>GGJIA Keyword Monitor 隐私政策</h1>
+<p>本政策说明 GGJIA Keyword Monitor（关键词监控台）如何访问、使用、存储和共享数据。运营联系邮箱：<a href="mailto:2529217349@qq.com">2529217349@qq.com</a>。最后更新：2026年11月20日。</p>
+<h2>1. 我们访问的数据及用途</h2>
+<ul>
+  <li><strong>账号与身份：</strong>邮箱、邮箱验证状态、账号标识及站点和功能权限，用于注册、登录、权限分配和区分数据归属。Google 授权时读取经验证的邮箱和基本身份标识，核对连接由指定账号授权。</li>
+  <li><strong>Search Console：</strong>授权账号可访问的属性及所选站点的查询词、页面、日期、点击、展示、点击率和平均排名，用于搜索表现监控、词页关系、周期对比与导出。这些统计不包含搜索者身份，可能有匿名查询、延迟或行数限制。</li>
+  <li><strong>Google Ads 关键词规划：</strong>经授权后读取可访问账号的客户ID、名称和类型，核对指定客户账号；规划查询可返回相关关键词、近似变体、估算月搜索量、逐月数据、广告竞争及参考出价。记录查询日期、地区、语言、搜索网络和统计月份，用于市场扩词与研究。当前连接处于授权和读取验证阶段，验证样本仅用于确认接口可用。</li>
+  <li><strong>用户提交资料：</strong>研究方向、种子词、网址、导入资料、任务说明、成果、审核及版本记录，用于用户选择的研究和协作流程。</li>
+  <li><strong>登录记录：</strong>登录时间、尝试邮箱、登录方式、结果和原因，用于账号排查与审计；未经核实的尝试邮箱与已验证身份分开标记。</li>
+</ul>
+<h2>2. Google 授权与密码</h2>
+<p>Search Console 采用只读访问；Google Drive 的 <code>drive.file</code> 权限用于本应用管理的专用文件和表格；Apps Script 的外部请求和触发器用于采集与维护。Ads 采用单独授权，Google 提供的 <code>adwords</code> scope 没有独立只读选项，本应用的 Ads 连接仅实现账号核对和关键词规划查询，不实现广告投放修改。</p>
+<p>Google 数据连接可保存离线授权凭据，以便在有效授权下继续读取。凭据保留在私有后台，不返回给普通成员、公开说明页或导出资料。普通成员使用的邮箱密码由 Firebase Authentication 验证；本应用不在 Google 表格、Drive 或脚本属性中保存明文密码。</p>
+<h2>3. 谁可以看到数据</h2>
+<p>业务工作台需要登录。总管理员分配站点及功能权限，同站获授权人员按权限查看、管理研究或协作；撤销或停用权限后，后续访问重新核验。Google 数据与资料不因知道工作台链接就自动公开。专用 Google 表格和 Drive 文件保持私有。</p>
+<p>Google 提供身份验证、Apps Script、Firebase、API、表格和文件存储服务。GitHub Pages 仅承载本公开说明站及政策，不承载业务报表、授权凭据或专用存储地址。Google、GitHub 等服务商可能按其政策处理基本访问日志、Cookie 和安全信息。</p>
+<h2>4. 人工分析和 AI 辅助</h2>
+<p>用户可以手动把选定资料交给本地 Codex 辅助分析；使用者的客户端可能把这些内容发送至其模型服务提供方。该传输由使用者选择，应仅包含获准的本站资料，并采用符合 Google 数据使用限制的服务与数据设置。网页当前不在后台自动调用独立的生成式 AI 接口。</p>
+<p>本应用不出售 Google 用户数据，不将其用于广告定向、信用评估、个人人格模拟或通用 AI／机器学习模型训练。Google API 数据的使用及传输遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>，包括适用的 Limited Use 要求。任何外部辅助分析也须满足这些限制；不能满足时，不应向该服务传输 Google 用户数据。</p>
+<h2>5. 存储与保留</h2>
+<ul>
+  <li>GSC 记录主要保存在运营者的专用私有 Google 表格，滚动保留最近5组周比较、6组月比较、1组三个月比较及必要基线；GGJIA 美国逐日明细保留6个月，后台按既有规则清理超期记录。</li>
+  <li>登录记录按北京时间滚动保留最近1个日历月，超过期限在后台维护或管理员查询时清理。</li>
+  <li>研究原件、解析资料、成果、版本和相关文件保存在专用私有存储。三站研究资料共用2GiB上限；同一报告保留近3版，已被研究引用的历史证据按引用保护保留。过期暂存和无引用旧版按每日维护规则清理，达到上限暂停新增。</li>
+  <li>账号权限、连接配置和授权凭据保存在私有后台；任务和成果按业务版本保留，需删除时由管理员按实际范围处理。用户已下载的文件和自行同步到本机的知识库副本由其自行管理。</li>
+</ul>
+<h2>6. 撤销授权与删除请求</h2>
+<p>Google 用户可在 <a href="https://myaccount.google.com/connections" rel="noopener noreferrer">Google 账号第三方连接设置</a>中撤销授权，阻止后续授权读取。撤销不会自动删除已保存业务记录。管理员也可停用成员和清理应用管理的资料；删除、停止采集、账号或历史记录处理请求，请发送至 <a href="mailto:2529217349@qq.com">2529217349@qq.com</a>，说明相关账号、站点及所需范围。运营者会核实身份并说明可处理的记录与实际结果。</p>
+<p>已被其他获授权人员下载或另存的副本不受应用远程控制；请求删除时应同时处理这些副本。受引用保护或业务审计关联的记录需要一并核对，不会因撤销授权就被冒充为已全部删除。</p>
+<h2>7. 政策更新</h2>
+<p>应用的数据类型、用途、共享或处理方式发生变化时，会更新本政策；需要新增 Google 权限或用户同意时，在访问相关数据前重新取得授权。请以本页更新日期和应用内实际启用状态为准。</p>
+<p><a href="./index.html">返回公开应用说明</a> · <a href="./terms.html">使用条款</a></p>
+</main>
+  <footer>GGJIA Keyword Monitor · <a href="mailto:2529217349@qq.com">联系运营者</a></footer>
+</body>
+</html>
